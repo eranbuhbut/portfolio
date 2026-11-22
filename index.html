@@ -971,127 +971,6 @@ header.stuck {
 header.stuck::before {
   opacity: 1;
 }
-.sub {
-  font-size: var(--t-sub);
-  font-weight: 500;
-  margin: 88px 0 10px;
-}
-.subp {
-  color: var(--mut);
-  margin: 0 0 28px;
-}
-.dsg-wrap {
-  display: grid;
-  gap: 36px;
-  align-items: start;
-}
-.dsgp {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 0 28px;
-}
-.dsg {
-  width: 100%;
-  border-collapse: collapse;
-}
-.dsg th,
-.dsg td {
-  text-align: start;
-  vertical-align: top;
-  padding: 22px 22px 22px 0;
-  font-weight: 400;
-}
-.dsg thead th {
-  padding-block: 16px;
-  font-size: var(--t-small);
-  color: var(--mut);
-}
-.dsg tbody tr {
-  border-top: 1px solid var(--line);
-}
-.dsg tbody th {
-  font-weight: 500;
-}
-.dsg tbody th a {
-  color: var(--ink);
-  text-decoration: underline;
-  text-decoration-color: var(--blue);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 5px;
-}
-.dsg tbody th a:hover {
-  color: var(--blue);
-}
-.dsg td {
-  color: var(--mut);
-}
-@media (max-width:820px) {
-  .sub {
-    margin-top: 64px;
-  }
-  .dsgp {
-    padding: 0 20px;
-  }
-  .dsg thead {
-    display: none;
-  }
-  .dsg tbody tr {
-    display: block;
-    padding: 20px 0;
-  }
-  .dsg tbody tr:first-child {
-    border-top: 0;
-  }
-  .dsg th,
-  .dsg td {
-    display: block;
-    padding: 4px 0;
-  }
-  .dsg td::before {
-    content: attr(data-l);
-    display: block;
-    font-size: var(--t-small);
-    margin-top: 6px;
-  }
-}
-.dsgfigs {
-  display: grid;
-  gap: 24px;
-  grid-template-columns: repeat(3,1fr);
-}
-.dsgfigs figure {
-  margin: 0;
-}
-.dsgfigs .ph {
-  aspect-ratio: 4/3;
-  overflow: hidden;
-  border-radius: 6px;
-  border-bottom: 4px solid var(--blue);
-  background: var(--ph);
-}
-.dsgfigs .cad {
-  background: #f1f0fe;
-}
-.dsgfigs img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.dsgfigs .cad img {
-  object-fit: contain;
-}
-.dsgfigs figcaption {
-  margin-top: 10px;
-  font-size: var(--t-small);
-  color: var(--mut);
-}
-@media (max-width:820px) {
-  .dsgfigs {
-    grid-template-columns: 1fr;
-  }
-}
 .skl {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -1220,18 +1099,18 @@ header.stuck::before {
                   <h3>Soft pneumatic gripper</h3>
                   <div class="tag">Personal project, no course, out of curiosity</div>
                 </div>
-                <p class="lead">Compressed air, an asymmetric geometry and a bending motion. A PneuNet gripper that closes from a hand-pushed syringe, holds pressure, and lifts a real object.</p>
+                <p class="lead">A PneuNet soft gripper that closes from a hand-pushed syringe, holds pressure and lifts a real object.</p>
               </div>
 
               
               <div class="steps">
                 <div class="step">
                   <b>Direct TPU print</b>
-                  <p>Air leaked between layers. Printing at 45° solved the bridging but risked bending-torsion coupling from the print-line anisotropy.</p>
+                  <p>Air leaked between layers; printing at 45° fixed the bridging but risked bending-torsion coupling.</p>
                 </div>
                 <div class="step">
                   <b>Switch to molds</b>
-                  <p>A PETG mold with an inner core, and cast silicone. The same porosity showed up in the PETG parts and was sealed with a thin silicone coat.</p>
+                  <p>PETG molds with an inner core, cast in silicone. Porosity in the PETG was sealed with a thin silicone coat.</p>
                 </div>
                 <div class="step">
                   <b>Three iterations</b>
@@ -1246,25 +1125,25 @@ header.stuck::before {
                     <div class="frame">
                       <img src="media/molds.jpg" alt="Three pairs of 3D-printed molds in blue, orange and yellow, with an orange and a yellow inner core and two cast silicone fingers">
                     </div>
-                    <p>Three mold sets: yellow (1), orange (2), blue (3). The working fingers were cast from mold 2.</p>
+                    <p>Three mold sets; the working fingers came from mold 2.</p>
                   </div>
                   <div class="slide">
                     <div class="frame">
                       <img src="media/iter1-cast.jpg" alt="A yellow printed core next to a cast silicone part with torn, uneven edges">
                     </div>
-                    <p>Iteration 1: the core, and a cast with torn edges and distortion.</p>
+                    <p>Iteration 1: the core and a torn cast.</p>
                   </div>
                   <div class="slide">
                     <div class="frame">
                       <img src="media/glue.jpg" alt="A hand pressing a syringe to inject silicone into a yellow printed mold held shut with clamps">
                     </div>
-                    <p>Casting: silicone injected with a syringe into a yellow mold held shut with clamps.</p>
+                    <p>Casting with a syringe, the mold held shut by clamps.</p>
                   </div>
                   <div class="slide">
                     <div class="frame">
                       <img src="media/clamp.jpg" alt="Two silicone fingers gripping a small blue toggle switch on a wooden desk">
                     </div>
-                    <p>The finished fingers closing on a toggle switch.</p>
+                    <p>The finished fingers closing on a switch.</p>
                   </div>
                 </div>
                 <div class="ctl">
@@ -1294,11 +1173,11 @@ header.stuck::before {
               <div class="note">
                 <div>
                   <h3>What isn’t known</h3>
-                  <p>The silicone is a cheap craft kit with no material data, so results are qualitative only. The thin wall was fixed by calibrating the inner holder and adding silicone by hand where needed.</p>
+                  <p>The silicone is a craft kit with no material data, so results are qualitative only.</p>
                 </div>
                 <div>
                   <h3>Next</h3>
-                  <p>Automation: an Arduino, a DC motor and a rack and pinion pushing the syringe plunger. For the next mold: a segmented core, or a core printed in PVA that dissolves in water.</p>
+                  <p>Automating the syringe with an Arduino, a DC motor and a rack and pinion.</p>
                 </div>
               </div>
             </div>
@@ -1314,21 +1193,21 @@ header.stuck::before {
                   <h3>ML-Based MicroMouse</h3>
                   <div class="tag">Personal project, learning ML on a real machine</div>
                 </div>
-                <p class="lead">A small differential-drive robot that started with hard-coded reflexes. The goal now is a controller learned from my own driving, trained on a PC and meant to run on the ESP32 itself, and a fair test of whether it beats the reflex version.</p>
+                <p class="lead">A small differential-drive robot that started with hard-coded reflexes. The goal is a controller learned from my own driving, trained on a PC and run on the ESP32.</p>
               </div>
 
               <div class="steps">
                 <div class="step">
                   <b>Reflexes first</b>
-                  <p>A Braitenberg-style avoidance controller on four IR sensors. It proved the wiring and the mechanics, and it is the baseline the learned controller has to beat.</p>
+                  <p>A Braitenberg-style avoidance controller on four IR sensors. It proved the wiring and is the baseline to beat.</p>
                 </div>
                 <div class="step">
                   <b>Rebuilding the chassis</b>
-                  <p>Version 1 had its heavy parts at the front and its drive wheels at the rear, so the wheels slipped in turns and the motors ran hot. Version 2 moved to an ESP32-C3, two 615 motors near the center and four wheels.</p>
+                  <p>Version 1 slipped in turns: heavy parts at the front, drive wheels at the rear, and hot motors. Version 2 moved to an ESP32-C3 with the motors near the center.</p>
                 </div>
                 <div class="step">
                   <b>Measuring before collecting</b>
-                  <p>Sensor noise is about 6 counts, but the gain differs between sensors and shifts 5–35% between sessions. Running the motors raises the jitter 10–40 times, so I added filter capacitors and still have to repeat the test.</p>
+                  <p>Sensor gain differs between sensors and shifts 5–35% between sessions. Running the motors raises the jitter 10–40 times; filter capacitors were added and the test is pending.</p>
                 </div>
               </div>
 
@@ -1343,13 +1222,13 @@ header.stuck::before {
                   <div class="frame">
                     <img src="media/mm-v1.jpg" alt="Version 1 built: an ESP32 board, IR sensors on a perfboard fan, and two small wheels with a caster at the front">
                   </div>
-                  <p>Version 1, built: IR sensors on a perfboard fan, drive wheels at the rear, a caster at the front.</p>
+                  <p>Version 1, built.</p>
                 </div>
                 <div>
                   <div class="frame">
                     <img src="media/mm-v2.jpg" alt="Version 2 from above: a black printed chassis with two gearboxes, four small wheels and the sensor fan">
                   </div>
-                  <p>Version 2: ESP32-C3, motors near the center, two wheels per side.</p>
+                  <p>Version 2: motors near the center.</p>
                 </div>
               </div>
 
@@ -1365,62 +1244,16 @@ header.stuck::before {
               <div class="note">
                 <div>
                   <h3>What isn’t known</h3>
-                  <p>Whether the learned controller beats the reflex baseline hasn’t been tested, because I haven’t recorded the first dataset yet. Part of the motor noise may be vibration and not electrical, and that is still not separated.</p>
+                  <p>Whether the learned controller beats the reflex baseline is untested; the first dataset isn’t recorded yet.</p>
                 </div>
                 <div>
                   <h3>Next</h3>
-                  <p>A short pilot recording, then a decision tree or random forest and a small neural network trained on my driving, compared with the reflex controller in closed-loop runs. If the learned one doesn’t win, that is still a result.</p>
+                  <p>A pilot recording, then a random forest and a small neural network, compared with the reflex controller in closed-loop runs. A negative result still counts.</p>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <h3 class="sub">Published designs</h3>
-        <p class="subp">Small parts I designed to fit an existing object, published on MakerWorld.</p>
-        <div class="dsg-wrap">
-          <div class="dsgp">
-            <table class="dsg">
-              <thead>
-                <tr><th scope="col">Part</th><th scope="col">Constraint</th><th scope="col">Decision</th><th scope="col">Material</th></tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row"><a href="https://makerworld.com/en/models/3049558-technics-sl-q2-replacement-foot-pla-tpu#profileId-3430482" target="_blank" rel="noopener">Technics SL-Q2 replacement foot</a></th>
-                  <td data-l="Constraint">Dimensions taken from an original foot; reuses the original mounting screw.</td>
-                  <td data-l="Decision">Two parts: a rigid shell and a TPU insert intended for vibration damping.</td>
-                  <td data-l="Material">PLA and TPU 95A</td>
-                </tr>
-                <tr>
-                  <th scope="row"><a href="https://makerworld.com/en/models/3139527-caddx-vista-camera-adapter-for-modern-o4-mounts" target="_blank" rel="noopener">Caddx Vista adapter for O4 mounts</a></th>
-                  <td data-l="Constraint">Same outer footprint as O4 adapters; inner cavity sized to the camera with no play.</td>
-                  <td data-l="Decision">Heat-resistant material, because the camera runs hot and PLA can warp.</td>
-                  <td data-l="Material">PETG, ABS or ASA</td>
-                </tr>
-                <tr>
-                  <th scope="row"><a href="https://makerworld.com/en/models/3563295-aeropress-travel-storage-insert-beans-filters" target="_blank" rel="noopener">AeroPress travel insert</a></th>
-                  <td data-l="Constraint">Fills the empty space inside the plunger.</td>
-                  <td data-l="Decision">A thread for the beans and a tab-and-slot lock for the filters, so both compartments can’t be opened at once.</td>
-                  <td data-l="Material">PETG</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="dsgfigs">
-            <figure>
-              <div class="ph"><img src="media/technics-foot.jpg" alt="A 3D-printed blue replacement foot next to the black original Technics foot"></div>
-              <figcaption>The replacement foot (left) next to the original.</figcaption>
-            </figure>
-            <figure>
-              <div class="ph cad"><img src="media/technics-section.png" alt="Cross-section CAD view of the two-part replacement foot, with a hatched outer part and an orange inner part"></div>
-              <figcaption>Section view of the two-part design, from the CAD model.</figcaption>
-            </figure>
-            <figure>
-              <div class="ph"><img src="media/vista-adapter.jpg" alt="A black 3D-printed adapter with a camera lens mounted in it, seen from above"></div>
-              <figcaption>The Vista adapter with the camera installed.</figcaption>
-            </figure>
-          </div>
-        </div>
-
       </section>
 
       
