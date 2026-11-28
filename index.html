@@ -1051,9 +1051,6 @@ header.stuck::before {
 .proj-head .facts {
   margin: 40px 0 0;
 }
-.hero {
-  padding-block: 80px 72px;
-}
 @media (max-width:820px) {
   .facts, .facts.f2 {
     grid-template-columns: 1fr;
@@ -1066,12 +1063,94 @@ header.stuck::before {
   .facts > div:first-child {
     border-top: 0;
   }
-  .hero {
-    padding-block: 48px 40px;
-  }
 }
 .about > * {
   min-width: 0;
+}
+
+.xp {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+.xr, .xp .xr:first-child, .xp .xr:last-child {
+  position: relative;
+  grid-template-columns: 200px 1fr;
+  gap: 0;
+  padding: 0 0 44px;
+  border: 0;
+}
+.xp .xr:last-child {
+  padding-bottom: 0;
+}
+.xr > div:last-child {
+  padding-inline-start: 40px;
+}
+.xr::before {
+  content: "";
+  position: absolute;
+  left: 200px;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--blue);
+  opacity: .45;
+}
+.xr:first-child::before {
+  top: 18px;
+}
+.xr:last-child::before {
+  bottom: auto;
+  height: 18px;
+}
+.xr::after {
+  content: "";
+  position: absolute;
+  left: 195px;
+  top: 12px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 2px solid var(--blue);
+  background: var(--tint);
+}
+.xr.now::after {
+  background: var(--blue);
+}
+.xw {
+  padding-top: 0;
+  line-height: 1.65;
+  padding-top: 4px;
+}
+#experience, #contact {
+  background: var(--tint);
+  box-shadow: 0 0 0 100vmax var(--tint);
+  clip-path: inset(0 -100vmax);
+  border-top: 0;
+}
+#about {
+  border-top: 0;
+}
+@media (max-width:820px) {
+  .xr, .xp .xr:first-child, .xp .xr:last-child {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .xr > * {
+    padding-inline-start: 30px;
+  }
+  .xr > div:last-child {
+    padding-inline-start: 30px;
+  }
+  .xr::before {
+    left: 5px;
+  }
+  .xr::after {
+    left: 0;
+  }
+}
+footer {
+  border-top: 0;
 }
 </style>
 </head>
@@ -1117,21 +1196,6 @@ header.stuck::before {
         </div>
         </div>
       </div>
-
-      <dl class="facts">
-        <div>
-          <dt>Studying</dt>
-          <dd>Mechanical engineering, B.Sc., at the Technion. Expected graduation 2028.</dd>
-        </div>
-        <div>
-          <dt>Now</dt>
-          <dd>Research assistant at the T-Sail Lab, and building an ML-based MicroMouse robot.</dd>
-        </div>
-        <div>
-          <dt>Before</dt>
-          <dd>Formula SAE monocoque development team, 2025 to 2026.</dd>
-        </div>
-      </dl>
 
       
       <section id="projects">
@@ -1343,17 +1407,18 @@ header.stuck::before {
       <section id="experience">
         <h2>Experience</h2>
         <div class="xp">
+          <div class="xr now">
+            <div class="xw">2026 – present</div>
+            <div>
+              <h3>Research assistant, T‑Sail Lab, Technion</h3>
+              <p>Mechanical design of components for fluid mechanics research on agricultural drones.</p>
+            </div>
+          </div>
           <div class="xr">
             <div class="xw">2025 – 2026</div>
             <div>
               <h3>Technion Formula SAE: monocoque development team</h3>
               <p>Structural redesign of a carbon-fibre monocoque concept: looking at failure points under bending and torsion, and adapting the design to carbon-fibre manufacturing.</p>
-            </div>
-          </div>
-          <div class="xr">
-            <div class="xw">2026 – present</div>
-            <div>
-              <h3>Research assistant, T‑Sail Lab, Technion</h3>
             </div>
           </div>
         </div>
